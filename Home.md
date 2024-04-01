@@ -3,7 +3,7 @@
 
 ## Welcome to My Repository! 🎉
 
-Welcome aboard! We are thrilled to have you here in this vibrant repository. Dive into a world of knowledge and practical examples, designed to enrich your coding journey with C++ and Data Structures & Algorithms.
+Welcome aboard! My name is Ansh, and I'm excited to have you here in this vibrant repository. I go by the GitHub username AnshRitesSavadatti, and you can reach me via email at anshsavadatti@gmail.com. Dive into a world of knowledge and practical examples, designed to enrich your coding journey with C++ and Data Structures & Algorithms.
 
 ## What You'll Find Here 📚
 
